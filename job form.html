@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            background-color: gray;
+            width: 400px;
+            padding: 10px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px;
+        }
+        h2{
+            text-align: center;
+        }
+        input{
+            margin: 5px;
+            padding: 5px;
+            border: none;
+            font-size: 15px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <H2><u>Job enrollment</u></H2>
+        <form>
+            <label for="username">username</label><br>
+            <input type="text" placeholder="username"><br>
+            <label for="Password">Password</label><br>
+            <input type="Password" placeholder="Password"><br>
+
+            <label for="email">email</label><br>
+            <input type="email"placeholder="email"><br>
+            <label for="About Yourself">About Yourself</label><br>
+            <textarea cols="30" rows="3" placeholder="Bio"></textarea><br>
+            <label for="Designation">Designatio</label><br>
+            <select>
+                <option value="software engineer">software engineer</option>
+                 <option value="sr.software engineer">sr.software engineer</option>
+                  <option value="tech lead">tech lead
+                     <option value="project manager">project manager</option>
+                     <select>
+                        <label for="DOB">DOB</label><br>
+                        <input type="date" id="date">
+                        <label for="Your image">Your image</label>
+                        <input type="file"><br>
+                        <label for="Mobile">Mobile</label><br>
+                        <input type="number" id="number"><br>
+                        <label for="Programing level">Programing level</label><br>
+                        <input type="checkbox" value="bignner">bignner
+                        <input type="checkbox" value="intermediate">intermediate
+                        <input type="checkbox" value="expert">expert <br>
+                        <label for="Expertise in">Expertise in</label><br>
+                        <input type="radio" name="Expertise" value="backend">backend
+                        <input type="radio" name="Expertise" value="frontend">frontend
+                        <input type="radio" name="Expertise" value="database">database
+                        <input type="radio" name="Expertise" value="fulstack">fulstack <br>
+                        <label for="website url">website url</label><br>
+                        <input type="url" placeholder="your website"><br>
+                        <input type="submit" value="enroll">
+                        <input type="reset" value="reset">
+                     </select>
+                      </form>
+                      </div>
+</body>
+</html>
